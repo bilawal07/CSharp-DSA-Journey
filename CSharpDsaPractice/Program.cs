@@ -1,6 +1,7 @@
 ﻿using CSharpDsaPractice._01_CSharp_Basics;
 using CSharpDsaPractice._02_Conditional_Control_Statements;
 using CSharpDsaPractice._03_Functions;
+using CSharpDsaPractice._04_Classes_Objects;
 
 // Execute Day 01
 //Day01_BasicSyntax.Run();
@@ -8,5 +9,8 @@ using CSharpDsaPractice._03_Functions;
 // Execute Day 02
 //Day02_Conditional_Control_Statements.Run();
 
-// Execute Day 02
-Day03_Functions.Run();
+// Execute Day 03
+//Day03_Functions.Run();
+
+// Execute Day 04
+Day04_Classes_objects.Run();
