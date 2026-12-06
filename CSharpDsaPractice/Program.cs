@@ -2,6 +2,7 @@
 using CSharpDsaPractice._02_Conditional_Control_Statements;
 using CSharpDsaPractice._03_Functions;
 using CSharpDsaPractice._04_Classes_Objects;
+using CSharpDsaPractice._05_PseudoCode_Flowchart;
 
 // Execute Day 01
 //Day01_BasicSyntax.Run();
@@ -13,4 +14,7 @@ using CSharpDsaPractice._04_Classes_Objects;
 //Day03_Functions.Run();
 
 // Execute Day 04
-Day04_Classes_objects.Run();
+//Day04_Classes_objects.Run();
+
+// Execute Day 05
+Day05_PseudoCode_Flowchart.Run();
