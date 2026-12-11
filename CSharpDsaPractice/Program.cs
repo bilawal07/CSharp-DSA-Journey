@@ -5,6 +5,7 @@ using CSharpDsaPractice._04_Classes_Objects;
 using CSharpDsaPractice._05_PseudoCode_Flowchart;
 using CSharpDsaPractice._06_1D_Array;
 using CSharpDsaPractice._06_2D_Jagged_Array;
+using CSharpDsaPractice._08_Strings;
 
 // Execute Day 01
 //Day01_BasicSyntax.Run();
@@ -25,4 +26,7 @@ using CSharpDsaPractice._06_2D_Jagged_Array;
 //Day06_1D_Array.Run();
 
 // Execute Day 07
-Day07_2D_Jagged_Array.Run();
+//Day07_2D_Jagged_Array.Run();
+
+// Execute Day 08
+Day08_Strings.Run();
