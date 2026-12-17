@@ -8,6 +8,7 @@ using CSharpDsaPractice._06_2D_Jagged_Array;
 using CSharpDsaPractice._08_Strings;
 using CSharpDsaPractice._09_Matrices;
 using CSharpDsaPractice._10_List;
+using CSharpDsaPractice._11_Dictionary;
 
 // Execute Day 01
 //Day01_BasicSyntax.Run();
@@ -37,4 +38,7 @@ using CSharpDsaPractice._10_List;
 //Day09_Matrices.Run();
 
 // Execute Day 10
-Day10_List.Run();
+//Day10_List.Run();
+
+// Execute Day 11
+Day11_Dictionary.Run();
