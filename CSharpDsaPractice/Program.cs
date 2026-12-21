@@ -10,6 +10,7 @@ using CSharpDsaPractice._09_Matrices;
 using CSharpDsaPractice._10_List;
 using CSharpDsaPractice._11_Dictionary;
 using CSharpDsaPractice._12_HashTable;
+using CSharpDsaPractice._13_StackQueue;
 
 // Execute Day 01
 //Day01_BasicSyntax.Run();
@@ -45,4 +46,7 @@ using CSharpDsaPractice._12_HashTable;
 //Day11_Dictionary.Run();
 
 // Execute Day 12
-Day12_HashTable.Run();
+//Day12_HashTable.Run();
+
+// Execute Day 13
+Day13_StackQueue.Run();
