@@ -11,6 +11,7 @@ using CSharpDsaPractice._10_List;
 using CSharpDsaPractice._11_Dictionary;
 using CSharpDsaPractice._12_HashTable;
 using CSharpDsaPractice._13_StackQueue;
+using CSharpDsaPractice._14_LinkedList;
 
 // Execute Day 01
 //Day01_BasicSyntax.Run();
@@ -49,4 +50,7 @@ using CSharpDsaPractice._13_StackQueue;
 //Day12_HashTable.Run();
 
 // Execute Day 13
-Day13_StackQueue.Run();
+//Day13_StackQueue.Run();
+
+// Execute Day 14
+Day14_LinkedList.Run();
